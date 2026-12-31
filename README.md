@@ -5,7 +5,7 @@
 
 ## Автор
 * **ФИО:** Кадкин Павел (Вариант 11)
-* **GitHub Pages:** [Открыть веб-страницу проекта](https://github.io)
+* **GitHub Pages:** `kadkinpavel.github.io/git-lab-kadkin/`
 
 ## Пройденные курсы и сертификаты
 1. **Stepik — «Основы Git и GitHub»:** [certificates/stepik сертификат.pdf](certificates/stepik%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82.pdf)
