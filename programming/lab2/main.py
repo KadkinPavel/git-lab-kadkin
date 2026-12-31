@@ -12,3 +12,9 @@ height = abs(y2 - y1)
 perimeter = 2 * (width + height)
 area = width * height
 print(perimeter, area)
+
+# Задача 2
+random.seed(3)
+num = random.randint(100, 999)
+print(num)
+print(num % 10, (num // 10) % 10)
